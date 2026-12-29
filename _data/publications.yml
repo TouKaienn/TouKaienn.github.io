@@ -6,6 +6,24 @@
 # Within each year, venue_sort groups venues alphabetically; source order is retained within a venue.
 
 main:
+  - title: "SVLAT: Scientific Visualization Literacy Assessment Test"
+    image: "/images/pubs/SVLAT.png"
+    authors: "Patrick Phuoc Do, <strong>Kaiyuan Tang</strong>, Kuangshi Ai, and Chaoli Wang"
+    year: 2027
+    venue_sort: "IEEE Transactions on Visualization and Computer Graphics"
+    conference_short: "PacificVis 2027"
+    conference: "<em>IEEE Transactions on Visualization and Computer Graphics (IEEE PacificVis 2027)</em>, Jun 2027."
+    preprint: "https://arxiv.org/abs/2603.19000"
+
+  - title: "Direct Topology Tracking in Continuous Implicit Models"
+    image: "/images/pubs/DirectTopology.png"
+    authors: "Guanqun Ma, David Lenz, <strong>Kaiyuan Tang</strong>, Hanqi Guo, Chaoli Wang, Tom Peterka, and Bei Wang"
+    year: 2027
+    venue_sort: "IEEE Transactions on Visualization and Computer Graphics"
+    conference_short: "PacificVis 2027"
+    conference: "<em>IEEE Transactions on Visualization and Computer Graphics (IEEE PacificVis 2027)</em>, Jun 2027."
+    preprint: "https://arxiv.org/abs/2609.12157"
+
   - title: "EVOLVE: Efficient Learned Volume Compression with Variable-Rate Encoding on a Cross-Domain Database"
     image: "/images/pubs/EVOLVE-comparison.png"
     image_class: "publication-teaser--evolve"
@@ -137,24 +155,6 @@ main:
     conference: "arXiv preprint arXiv:2606.05525, 2026."
     pdf: "https://arxiv.org/abs/2606.05525"
     code: "https://github.com/KuangshiAi/SciVisAgentSkills"
-
-  - title: "SVLAT: Scientific Visualization Literacy Assessment Test"
-    image: "/images/pubs/SVLAT.png"
-    authors: "Patrick Phuoc Do, <strong>Kaiyuan Tang</strong>, Kuangshi Ai, and Chaoli Wang"
-    year: 2026
-    venue_sort: "arXiv"
-    conference_short: "arXiv"
-    conference: "arXiv preprint arXiv:2603.19000, 2026."
-    pdf: "https://arxiv.org/abs/2603.19000"
-
-  - title: "Direct Topology Tracking in Continuous Implicit Models"
-    image: "/images/pubs/DirectTopology.png"
-    authors: "Guanqun Ma, David Lenz, <strong>Kaiyuan Tang</strong>, Hanqi Guo, Chaoli Wang, Tom Peterka, and Bei Wang"
-    year: 2026
-    venue_sort: "arXiv"
-    conference_short: "arXiv"
-    conference: "arXiv preprint arXiv:2609.12157, 2026."
-    pdf: "https://arxiv.org/abs/2609.12157"
 
   - title: "Meta-INR: Efficient Encoding of Volumetric Data via Meta-Learning Implicit Neural Representation"
     image: "/images/pubs/MetaINR.png"
