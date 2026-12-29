@@ -70,16 +70,6 @@ main:
     video: "https://academicweb.nd.edu/~cwang11/videos/vis26-sg.mp4"
     page: "https://smin0136.github.io/super-gaussian-project"
 
-  - title: "CoBranchMR: Supporting Parallel Design and Conflict Resolution in Mixed Reality"
-    image: "/images/pubs/CoBranchMR.png"
-    authors: "Niloofar Sayadi, <strong>Kaiyuan Tang</strong>, Yunhao Xing, Simret Gebreegziabher, Chaoli Wang, and Diego Gómez-Zará"
-    year: 2026
-    venue_sort: "ACM Conference on Computer-Supported Cooperative Work and Social Computing"
-    conference_short: "CSCW Demo 2026"
-    conference: "In <em>Proceedings of ACM Conference on Computer-Supported Cooperative Work and Social Computing (Demonstrations)</em>, Salt Lake City, UT, Oct 2026."
-    pdf: "https://academicweb.nd.edu/~cwang11/papers/cscw26-cbmr.pdf"
-    video: "https://academicweb.nd.edu/~cwang11/videos/cscw26-cbmr.qt"
-
   - title: "TexGS-VolVis: Expressive Scene Editing for Volume Visualization via Textured Gaussian Splatting"
     image: "/images/pubs/TexGSVolVis.png"
     authors: "<strong>Kaiyuan Tang</strong>, Kuangshi Ai, Jun Han, and Chaoli Wang"
